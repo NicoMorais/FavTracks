@@ -1,6 +1,6 @@
 @FavTracks_HostAddress = http://localhost:5206
 
-GET {{FavTracks_HostAddress}}/weatherforecast/
+GET {{FavTracks_HostAddress}}/health
 Accept: application/json
 
 ###
